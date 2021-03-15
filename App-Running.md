@@ -12,11 +12,10 @@ Step 3: Create database for this app using mongodb atlas and also create collect
 
 Step 4: Copy the connection string and add it to the created app and retrieve data created from the database and it can be verified by using the localhost/db url
 
-Step 5: Push your code to the github repository and make it public
 
 ![3](https://user-images.githubusercontent.com/79540472/111097050-02e42d80-84fe-11eb-9b67-8bb4e53c1c4a.png)
 
-
+Step 5: Push your code to the github repository and make it public
 
 ![4](https://user-images.githubusercontent.com/79540472/111097052-02e42d80-84fe-11eb-8cc1-9fc61de0bd11.png)
 
