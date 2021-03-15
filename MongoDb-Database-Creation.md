@@ -2,6 +2,7 @@
 https://account.mongodb.com/account/login
 
 2)Create new project
+
 3) Then a new cluster would get created for the project
 
 ![1](https://user-images.githubusercontent.com/79540472/111098109-07114a80-8500-11eb-9d58-b91c3b51befa.png)
@@ -15,6 +16,7 @@ https://account.mongodb.com/account/login
 ![2](https://user-images.githubusercontent.com/79540472/111098112-07a9e100-8500-11eb-92d9-fb74958d0f56.png)
 
 6) Now go to main project page and open connect tab under the cluster you created
+
 7) Click on connect your application
 
 ![conenct](https://user-images.githubusercontent.com/79540472/111098114-07a9e100-8500-11eb-844d-ea602764ac8c.png)
